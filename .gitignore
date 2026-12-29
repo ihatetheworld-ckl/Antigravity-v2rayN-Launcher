@@ -1,0 +1,4 @@
+.launcher-test-*/
+*.log
+*.bak
+*.lnk
